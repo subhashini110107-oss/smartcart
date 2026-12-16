@@ -1,0 +1,21 @@
+
+{
+  "name": "Smart Cart",
+  "short_name": "Smart Cart",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "description": "Smart Cart Shopping Application",
+  "icons": [
+    {
+      "src": "smart-cart-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
